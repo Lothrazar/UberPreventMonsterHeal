@@ -1,0 +1,35 @@
+{
+  "$schema": "../config-schema.json",
+  "name": "Uber Prevent Monster Heal tweaks",
+  "description": "Customized PMH rules for all Pandemonium Uber bosses and regeneration.  Requires D2RMM ",
+  "author": "Lothrazar",
+  "website": "https://www.nexusmods.com/diablo2resurrected/mods/1459",
+  "version": "1.0",
+  "config": [
+    {
+      "id": "allowPMH",
+      "type": "checkbox",
+      "name": "Allow Prevent Monster Heal",
+      "description": "If true, this removes the boss flag that blocks Prevent Monster Heal from working on Ubers",
+      "defaultValue": true
+    },
+    {
+      "id": "regenPercent",
+      "type": "number",
+      "name": "Regeneration Rate (%)",
+      "description": "100 = Vanilla healing, 50 = Half healing, 200 = double healing, 0 = Disable healing completely",
+      "defaultValue": 100,
+      "minValue": 0,
+      "maxValue": 200
+    },
+    {
+      "id": "hpPercent",
+      "type": "number",
+      "name": "Max Health (%)",
+      "description": "Scales minimum and maximum Hell HP for all Uber bosses (100 = Vanilla)",
+      "defaultValue": 100,
+      "minValue": 10,
+      "maxValue": 500
+    }
+  ]
+}
