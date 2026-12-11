@@ -18,7 +18,7 @@
       "type": "number",
       "name": "Regeneration Rate (%)",
       "description": "100 = Vanilla healing, 50 = Half healing, 200 = double healing, 0 = Disable healing completely",
-      "defaultValue": 100,
+      "defaultValue": 50,
       "minValue": 0,
       "maxValue": 200
     },
